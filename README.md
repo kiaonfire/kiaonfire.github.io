@@ -227,3 +227,12 @@ Option 3 minimal framework pages (2026-10-16):
 - Reuses the action and example material from the Option 2 guide's accessible HTML text, with topic-specific edits where needed.
 - Option 1's full HTML content and Option 2's embedded PDFs and accessible text remain unchanged.
 - The UQ-style design switcher determines which one of the three presentations is visible.
+
+
+## 2026-12-08: Content plan redesign
+- 39 framework pages and 18 quick how-to pages matched to the supplied workbook by title.
+- Option 1: what, why, practice, relationship, explore further. Option 2: matching PDF and HTML reading version. Option 3: student impact, signs, inclusive teaching response, practice, intended student outcome, relationship and knowledge.
+- Resource names and intended changes come from the supplied Page map. Blank knowledge cells use a generic clearly marked placeholder. Student-perspective/evidence slots are suggested additions; no quotes, media or resources have been invented. Existing guidance copy and actions are retained as drafts for review.
+- content-plan.json provides a topic-to-file and planned-asset manifest. HTML and PDF files are static; changes to the manifest do not automatically update them.
+- Based on the available October 16 full archive; the later October 19 full ZIP could not be recovered. Quick how-to pages were rebuilt using the standard framework-page shell, preserving their related framework links.
+- For local testing, run `python -m http.server 8000` from this directory and open http://localhost:8000/ (or open index.html directly). The PDFs are planning prototypes, not official UQ publications.
