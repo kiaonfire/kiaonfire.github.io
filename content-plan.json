@@ -1,0 +1,1295 @@
+[
+  {
+    "id": "T01",
+    "domain": "Curriculum",
+    "area": "Respect",
+    "title": "Diverse perspectives in the curriculum",
+    "definition": "Diverse identities, disciplines, and ways of knowing are represented through readings and guest speakers, where feasible.",
+    "impact": "Teaching is never neutral. Choices about readings, cases, examples, guest speakers, classroom norms and professional pathways tell students whose lives and knowledge are considered normal, legitimate or peripheral. When students cannot recognise themselves or their communities in the discipline, participation can start to feel risky or pointless.",
+    "signs": [
+      "The course may centre only a narrow set of identities, voices or professional pathways.",
+      "Students may encounter norms that quietly position some ways of being as more legitimate than others.",
+      "Participation can become more cautious when students expect to be stereotyped, ignored or made responsible for representing a whole group."
+    ],
+    "actions": [
+      "Review who appears across readings, examples and guest speakers over the full course or program, not just one week.",
+      "Add texts, cases and professional voices that widen what counts as expertise within the discipline.",
+      "Show students that there are multiple credible ways into the field and multiple communities affected by it."
+    ],
+    "practice": "Diverse perspectives reading list design",
+    "relationship": "Reading-list redesign workshop",
+    "evaluation": "More relevant perspectives represented; check revised list with students.",
+    "knowledge": "Resource",
+    "filename": "respect-curriculum-diverse-perspectives.html"
+  },
+  {
+    "id": "T02",
+    "domain": "Curriculum",
+    "area": "Respect",
+    "title": "Meaningful inclusion in the curriculum",
+    "definition": "Marginalised perspectives are embedded as substantive, not token.",
+    "impact": "Teaching is never neutral. Choices about readings, cases, examples, guest speakers, classroom norms and professional pathways tell students whose lives and knowledge are considered normal, legitimate or peripheral. When students cannot recognise themselves or their communities in the discipline, participation can start to feel risky or pointless.",
+    "signs": [
+      "The course may centre only a narrow set of identities, voices or professional pathways.",
+      "Students may encounter norms that quietly position some ways of being as more legitimate than others.",
+      "Participation can become more cautious when students expect to be stereotyped, ignored or made responsible for representing a whole group."
+    ],
+    "actions": [
+      "Build these perspectives into core concepts, not sidebars or optional extras.",
+      "Connect them to the main learning questions of the course.",
+      "Avoid including a perspective only when discussing disadvantage or diversity itself."
+    ],
+    "practice": "Perspectives audit - working with students to weave through curriculum rather than stand alone \"special\" topic",
+    "relationship": "Curriculum weaving lab",
+    "evaluation": "Inclusion is integrated across learning activities rather than confined to one week.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "respect-curriculum-substantive.html"
+  },
+  {
+    "id": "T03",
+    "domain": "Curriculum",
+    "area": "Respect",
+    "title": "Inclusive learning outcomes",
+    "definition": "Make inclusive capabilities explicit in learning outcomes where they are genuinely part of disciplinary or professional practice.",
+    "impact": "Learning outcomes signal what a course regards as important. If capabilities such as working across difference, cultural capability, ethical judgement or communicating with diverse audiences matter in the discipline but remain implicit, they are easy to leave untaught or unassessed. Naming relevant capabilities helps students see their purpose and gives teaching teams something clear to teach, practise and assess.",
+    "signs": [
+      "Course outcomes focus only on technical knowledge even though professional practice also requires judgement, communication, ethical decision-making or working across difference.",
+      "Inclusive capabilities appear in teaching activities but are not named in the outcomes or assessment.",
+      "Students are expected to infer professional or cultural expectations without being given opportunities to practise them."
+    ],
+    "actions": [
+      "Identify an inclusive capability that genuinely matters in your discipline, such as ethical judgement or working across difference.",
+      "Write it as an observable outcome students can demonstrate.",
+      "Align an activity and assessment criterion so students can practise and show the capability."
+    ],
+    "practice": "Outcome rewrite cards",
+    "relationship": "Outcome interpretation studio",
+    "evaluation": "Students can explain the intended capability without relying on hidden conventions.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "respect-curriculum-outcomes.html"
+  },
+  {
+    "id": "T04",
+    "domain": "Curriculum",
+    "area": "Equity",
+    "title": "Designing for diverse student needs",
+    "definition": "Course design reflects anticipated cohort needs, drawing on past and current enrolment data.",
+    "impact": "The same course requirement can land very differently depending on time, money, care, disability, work, housing or confidence. Equity asks whether students with different lives have a real opportunity to participate and succeed, rather than simply receiving the same rule.",
+    "signs": [
+      "Requirements may assume spare time, predictable schedules, money, transport or uninterrupted study conditions.",
+      "Support or flexibility may exist only after a student discloses private circumstances.",
+      "One difficult week can become a major barrier when recovery is not built in."
+    ],
+    "actions": [
+      "Review common barriers from prior offerings and likely cohort patterns before the semester begins.",
+      "Use those patterns to decide where early clarity, flexibility or scaffolding is most needed.",
+      "Treat differences in cohort composition as design information, not anomalies."
+    ],
+    "practice": "Course-week mapper",
+    "relationship": "Workload negotiation workshop",
+    "evaluation": "Fewer avoidable clashes and more realistic weekly expectations.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "equity-curriculum-varied-needs.html"
+  },
+  {
+    "id": "T05",
+    "domain": "Curriculum",
+    "area": "Equity",
+    "title": "Flexible course design",
+    "definition": "Course structures, support and timelines are designed around realistic student loads, building in flexibility for competing responsibilities.",
+    "impact": "The same course requirement can land very differently depending on time, money, care, disability, work, housing or confidence. Equity asks whether students with different lives have a real opportunity to participate and succeed, rather than simply receiving the same rule.",
+    "signs": [
+      "Requirements may assume spare time, predictable schedules, money, transport or uninterrupted study conditions.",
+      "Support or flexibility may exist only after a student discloses private circumstances.",
+      "One difficult week can become a major barrier when recovery is not built in."
+    ],
+    "actions": [
+      "Check the weekly load, not just the total workload.",
+      "Avoid designs that assume long uninterrupted blocks of free time.",
+      "Create part-time and interrupted study pathways that remain coherent and worthwhile."
+    ],
+    "practice": "Flexible pathway planner",
+    "relationship": "Pathway co-design sprint",
+    "evaluation": "Students can participate through workable routes without losing learning opportunities.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "equity-curriculum-flexibility.html"
+  },
+  {
+    "id": "T06",
+    "domain": "Curriculum",
+    "area": "Equity",
+    "title": "Reducing hidden course costs",
+    "definition": "Financial barriers are minimised using library/free alternatives; unavoidable costs are flagged early.",
+    "impact": "The same course requirement can land very differently depending on time, money, care, disability, work, housing or confidence. Equity asks whether students with different lives have a real opportunity to participate and succeed, rather than simply receiving the same rule.",
+    "signs": [
+      "Requirements may assume spare time, predictable schedules, money, transport or uninterrupted study conditions.",
+      "Support or flexibility may exist only after a student discloses private circumstances.",
+      "One difficult week can become a major barrier when recovery is not built in."
+    ],
+    "actions": [
+      "Audit costs beyond tuition, including software, travel, printing, uniforms or materials.",
+      "Use free or library-supported options wherever possible.",
+      "Where costs are unavoidable, give students early notice and advice about support."
+    ],
+    "practice": "Cost discovery calculator",
+    "relationship": "Zero-cost textbook building",
+    "evaluation": "Lower compulsory out-of-pocket costs and clearer advance information.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "equity-curriculum-costs.html"
+  },
+  {
+    "id": "T07",
+    "domain": "Curriculum",
+    "area": "Accessibility",
+    "title": "Accessible learning materials and environments",
+    "definition": "Materials and learning environments are designed for accessibility — physical access, captions, alt text, screen-reader compatibility.",
+    "impact": "Accessibility is about usability, not just technical availability. A resource, room or activity can exist while still costing some students far more energy to perceive, navigate, understand or act on. Repeated friction sends a message about who the default user is.",
+    "signs": [
+      "Key information or activities may be hard to perceive, navigate or complete in the available format or environment.",
+      "Students may need to ask repeatedly for versions or arrangements that could have been built in.",
+      "The effort needed just to access the learning can compete with the effort needed to learn."
+    ],
+    "actions": [
+      "Adopt accessible document and media practices as standard workflow.",
+      "Consider room layout, physical access, acoustics and technology at the planning stage.",
+      "Treat accessibility as part of normal course design, not a separate afterthought."
+    ],
+    "practice": "Resource accessibility repair guide",
+    "relationship": "Access walkthrough",
+    "evaluation": "Fewer access blockers in tested materials and navigation.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "accessibility-curriculum-environments.html"
+  },
+  {
+    "id": "T08",
+    "domain": "Curriculum",
+    "area": "Accessibility",
+    "title": "Prioritising essential course content",
+    "definition": "Course materials clearly distinguish essential from optional content, so students with limited time or energy can prioritise important content or activities.",
+    "impact": "Accessibility is about usability, not just technical availability. A resource, room or activity can exist while still costing some students far more energy to perceive, navigate, understand or act on. Repeated friction sends a message about who the default user is.",
+    "signs": [
+      "Key information or activities may be hard to perceive, navigate or complete in the available format or environment.",
+      "Students may need to ask repeatedly for versions or arrangements that could have been built in.",
+      "The effort needed just to access the learning can compete with the effort needed to learn."
+    ],
+    "actions": [
+      "Label core tasks and readings clearly.",
+      "Avoid making students guess what matters most.",
+      "Use structure to help students re-enter after disruption."
+    ],
+    "practice": "Essential-content sorter",
+    "relationship": "Resource usefulness review",
+    "evaluation": "Reduced unnecessary workload while preserving core learning.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "accessibility-curriculum-essential.html"
+  },
+  {
+    "id": "T09",
+    "domain": "Curriculum",
+    "area": "Accessibility",
+    "title": "Proactive accessibility and common adjustments",
+    "definition": "Adjustments are available proactively, as part of normal course design, so students can access them without needing to disclose first.",
+    "impact": "Accessibility is about usability, not just technical availability. A resource, room or activity can exist while still costing some students far more energy to perceive, navigate, understand or act on. Repeated friction sends a message about who the default user is.",
+    "signs": [
+      "Key information or activities may be hard to perceive, navigate or complete in the available format or environment.",
+      "Students may need to ask repeatedly for versions or arrangements that could have been built in.",
+      "The effort needed just to access the learning can compete with the effort needed to learn."
+    ],
+    "actions": [
+      "Identify the supports many students may need and design them in from the start.",
+      "Avoid positioning common access routes as exceptional privileges.",
+      "Reduce the amount of personal information students need to provide to participate."
+    ],
+    "practice": "Recurring-barrier design matrix",
+    "relationship": "Barrier resolution roundtable",
+    "evaluation": "Fewer avoidable recurring barriers, with adjustment access preserved.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "accessibility-curriculum-proactive.html"
+  },
+  {
+    "id": "T10",
+    "domain": "Curriculum",
+    "area": "Language",
+    "title": "Teaching academic literacies",
+    "definition": "Language and literacy development is a core curriculum responsibility, scaffolded rather than assumed.",
+    "impact": "University contains many hidden rules: what “critical analysis” means, what a rubric is really asking for, when it is acceptable to ask for help, or what counts as “professional” behaviour. If those rules remain unspoken, familiarity can be mistaken for capability.",
+    "signs": [
+      "Important expectations may remain implicit or be expressed only through insider terminology.",
+      "Students may be expected to infer processes or disciplinary conventions through trial and error.",
+      "Assessment can feel like a test of hidden rules rather than a supported opportunity to learn."
+    ],
+    "actions": [
+      "Treat reading, writing, speaking and disciplinary interpretation as teachable parts of the course.",
+      "Sequence those literacies over time instead of assuming students already know them.",
+      "Avoid framing support as remedial for only some students."
+    ],
+    "practice": "Literacy scaffold builder",
+    "relationship": "Unpack the task together",
+    "evaluation": "Students can practise the necessary literacies before being assessed.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "language-curriculum-scaffolding.html"
+  },
+  {
+    "id": "T11",
+    "domain": "Curriculum",
+    "area": "Language",
+    "title": "Making academic expectations explicit",
+    "definition": "Transparent expectations on terminology and outcomes replace hidden norms.",
+    "impact": "University contains many hidden rules: what “critical analysis” means, what a rubric is really asking for, when it is acceptable to ask for help, or what counts as “professional” behaviour. If those rules remain unspoken, familiarity can be mistaken for capability.",
+    "signs": [
+      "Important expectations may remain implicit or be expressed only through insider terminology.",
+      "Students may be expected to infer processes or disciplinary conventions through trial and error.",
+      "Assessment can feel like a test of hidden rules rather than a supported opportunity to learn."
+    ],
+    "actions": [
+      "Name what key terms mean in the discipline and why they matter.",
+      "Explain what quality looks like before assessment, not only after it.",
+      "Replace vague expectations with examples and plain explanations."
+    ],
+    "practice": "Expectation translator",
+    "relationship": "Newcomer guide co-authorship",
+    "evaluation": "New students can find and understand key expectations.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "language-curriculum-expectations.html"
+  },
+  {
+    "id": "T12",
+    "domain": "Curriculum",
+    "area": "Language",
+    "title": "Embedding language support in courses",
+    "definition": "Built-in language support (glossaries, worked examples) is available to all, without needing to self-identify.",
+    "impact": "University contains many hidden rules: what “critical analysis” means, what a rubric is really asking for, when it is acceptable to ask for help, or what counts as “professional” behaviour. If those rules remain unspoken, familiarity can be mistaken for capability.",
+    "signs": [
+      "Important expectations may remain implicit or be expressed only through insider terminology.",
+      "Students may be expected to infer processes or disciplinary conventions through trial and error.",
+      "Assessment can feel like a test of hidden rules rather than a supported opportunity to learn."
+    ],
+    "actions": [
+      "Create resources that any student can use without disclosing difficulty.",
+      "Place support at the point of need rather than elsewhere on a separate website.",
+      "Normalise using glossaries, exemplars and worked examples."
+    ],
+    "practice": "Embedded language mini-lesson",
+    "relationship": "Language activity design lab",
+    "evaluation": "More opportunities to practise disciplinary language in context.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "language-curriculum-built-in-support.html"
+  },
+  {
+    "id": "T13",
+    "domain": "Teaching",
+    "area": "Respect",
+    "title": "Creating a respectful learning environment",
+    "definition": "Explicit norms for respectful, psychologically safe engagement are set so students can contribute and take risks.",
+    "impact": "Teaching is never neutral. Choices about readings, cases, examples, guest speakers, classroom norms and professional pathways tell students whose lives and knowledge are considered normal, legitimate or peripheral. When students cannot recognise themselves or their communities in the discipline, participation can start to feel risky or pointless.",
+    "signs": [
+      "The course may centre only a narrow set of identities, voices or professional pathways.",
+      "Students may encounter norms that quietly position some ways of being as more legitimate than others.",
+      "Participation can become more cautious when students expect to be stereotyped, ignored or made responsible for representing a whole group."
+    ],
+    "actions": [
+      "Co-create or clearly state discussion norms early.",
+      "Name the value of disagreement without humiliation or dismissal.",
+      "Return to the norms when a difficult conversation or tense moment arises."
+    ],
+    "practice": "Learning agreement builder",
+    "relationship": "Class agreement assembly",
+    "evaluation": "Students know shared expectations and how problems will be addressed.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "respect-teaching-environment.html"
+  },
+  {
+    "id": "T14",
+    "domain": "Teaching",
+    "area": "Respect",
+    "title": "Using students’ lived experience in teaching",
+    "definition": "Students’ varied life experiences and ways of engaging are drawn on as an asset, not treated as a deficit.",
+    "impact": "Teaching is never neutral. Choices about readings, cases, examples, guest speakers, classroom norms and professional pathways tell students whose lives and knowledge are considered normal, legitimate or peripheral. When students cannot recognise themselves or their communities in the discipline, participation can start to feel risky or pointless.",
+    "signs": [
+      "The course may centre only a narrow set of identities, voices or professional pathways.",
+      "Students may encounter norms that quietly position some ways of being as more legitimate than others.",
+      "Participation can become more cautious when students expect to be stereotyped, ignored or made responsible for representing a whole group."
+    ],
+    "actions": [
+      "Invite different kinds of examples, applications and experiences into discussion.",
+      "Avoid assuming there is one normal pathway or life situation behind every student response.",
+      "Treat difference as useful insight into the field rather than a deviation from the norm."
+    ],
+    "practice": "Voluntary experience activity designer",
+    "relationship": "Contribution consent workshop",
+    "evaluation": "Students can contribute without being expected to disclose personal information.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "respect-teaching-lived-experience.html"
+  },
+  {
+    "id": "T15",
+    "domain": "Teaching",
+    "area": "Respect",
+    "title": "Responding to microaggressions in class",
+    "definition": "Microaggressions, whether from students or staff, are proactively addressed when they arise.",
+    "impact": "Teaching is never neutral. Choices about readings, cases, examples, guest speakers, classroom norms and professional pathways tell students whose lives and knowledge are considered normal, legitimate or peripheral. When students cannot recognise themselves or their communities in the discipline, participation can start to feel risky or pointless.",
+    "signs": [
+      "The course may centre only a narrow set of identities, voices or professional pathways.",
+      "Students may encounter norms that quietly position some ways of being as more legitimate than others.",
+      "Participation can become more cautious when students expect to be stereotyped, ignored or made responsible for representing a whole group."
+    ],
+    "actions": [
+      "Prepare a simple response line so harmful comments do not go unaddressed.",
+      "Separate the behaviour from the person while remaining clear about impact.",
+      "Follow up when needed and connect students with support if a moment has landed badly."
+    ],
+    "practice": "Response rehearsal cards",
+    "relationship": "Repair and prevention studio",
+    "evaluation": "Staff have actionable response practices and students know safe support routes.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "respect-teaching-microaggressions.html"
+  },
+  {
+    "id": "T16",
+    "domain": "Teaching",
+    "area": "Equity",
+    "title": "Encouraging students to seek help",
+    "definition": "A culture of help-seeking is actively cultivated and normalised, with academic and wellbeing support promoted throughout the semester.",
+    "impact": "The same course requirement can land very differently depending on time, money, care, disability, work, housing or confidence. Equity asks whether students with different lives have a real opportunity to participate and succeed, rather than simply receiving the same rule.",
+    "signs": [
+      "Requirements may assume spare time, predictable schedules, money, transport or uninterrupted study conditions.",
+      "Support or flexibility may exist only after a student discloses private circumstances.",
+      "One difficult week can become a major barrier when recovery is not built in."
+    ],
+    "actions": [
+      "Explain where students can go for help and why using support is normal.",
+      "Repeat support pathways at pressure points, not just in week 1.",
+      "Frame help-seeking as part of learning, not evidence of failure."
+    ],
+    "practice": "Help-route friction audit",
+    "relationship": "Help pathway test",
+    "evaluation": "Help is easier to locate and access; students can identify the next step.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "equity-teaching-help-seeking.html"
+  },
+  {
+    "id": "T17",
+    "domain": "Teaching",
+    "area": "Equity",
+    "title": "Providing learning materials early",
+    "definition": "Course materials are released early, giving students who need extra time the chance to engage before class.",
+    "impact": "The same course requirement can land very differently depending on time, money, care, disability, work, housing or confidence. Equity asks whether students with different lives have a real opportunity to participate and succeed, rather than simply receiving the same rule.",
+    "signs": [
+      "Requirements may assume spare time, predictable schedules, money, transport or uninterrupted study conditions.",
+      "Support or flexibility may exist only after a student discloses private circumstances.",
+      "One difficult week can become a major barrier when recovery is not built in."
+    ],
+    "actions": [
+      "Share key slides, readings or guiding questions in advance where possible.",
+      "Prioritise early release of materials that require heavier reading or planning.",
+      "Use early release to help students organise work, care and access arrangements."
+    ],
+    "practice": "Release rhythm planner",
+    "relationship": "Release agreement",
+    "evaluation": "Materials are available predictably enough for preparation.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "equity-teaching-release-early.html"
+  },
+  {
+    "id": "T18",
+    "domain": "Teaching",
+    "area": "Equity",
+    "title": "Re-engaging disengaged students",
+    "definition": "Engagement data is monitored, with proactive outreach to disengaged students.",
+    "impact": "The same course requirement can land very differently depending on time, money, care, disability, work, housing or confidence. Equity asks whether students with different lives have a real opportunity to participate and succeed, rather than simply receiving the same rule.",
+    "signs": [
+      "Requirements may assume spare time, predictable schedules, money, transport or uninterrupted study conditions.",
+      "Support or flexibility may exist only after a student discloses private circumstances.",
+      "One difficult week can become a major barrier when recovery is not built in."
+    ],
+    "actions": [
+      "Notice patterns early rather than waiting for failure.",
+      "Use low-stakes outreach that communicates care rather than surveillance.",
+      "Make the route back into the course simple and specific."
+    ],
+    "practice": "Supportive outreach message builder",
+    "relationship": "Re-entry design session",
+    "evaluation": "Students can return to learning without penalty or forced disclosure where feasible.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "equity-teaching-engagement-outreach.html"
+  },
+  {
+    "id": "T19",
+    "domain": "Teaching",
+    "area": "Accessibility",
+    "title": "Building processing time into teaching",
+    "definition": "Varied processing needs are accounted for in pace and structure, with processing time built in.",
+    "impact": "Accessibility is about usability, not just technical availability. A resource, room or activity can exist while still costing some students far more energy to perceive, navigate, understand or act on. Repeated friction sends a message about who the default user is.",
+    "signs": [
+      "Key information or activities may be hard to perceive, navigate or complete in the available format or environment.",
+      "Students may need to ask repeatedly for versions or arrangements that could have been built in.",
+      "The effort needed just to access the learning can compete with the effort needed to learn."
+    ],
+    "actions": [
+      "Pause after complex explanations and allow time to think.",
+      "Chunk information and signpost transitions.",
+      "Do not equate fast verbal response with understanding."
+    ],
+    "practice": "Pacing planner",
+    "relationship": "Pacing trial",
+    "evaluation": "Students report enough time to process and formulate contributions.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "accessibility-teaching-processing.html"
+  },
+  {
+    "id": "T20",
+    "domain": "Teaching",
+    "area": "Accessibility",
+    "title": "Multimodal teaching",
+    "definition": "Multimodal delivery is routine: spoken explanation accompanies visuals, recordings are captioned.",
+    "impact": "Accessibility is about usability, not just technical availability. A resource, room or activity can exist while still costing some students far more energy to perceive, navigate, understand or act on. Repeated friction sends a message about who the default user is.",
+    "signs": [
+      "Key information or activities may be hard to perceive, navigate or complete in the available format or environment.",
+      "Students may need to ask repeatedly for versions or arrangements that could have been built in.",
+      "The effort needed just to access the learning can compete with the effort needed to learn."
+    ],
+    "actions": [
+      "Present essential information in more than one way where appropriate.",
+      "Ensure recordings and key media are captioned and navigable.",
+      "Describe important visuals or demonstrate how to interpret them."
+    ],
+    "practice": "Representation builder",
+    "relationship": "Meaning check lab",
+    "evaluation": "Students can use different formats to reach the same understanding.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "accessibility-teaching-multimodal.html"
+  },
+  {
+    "id": "T21",
+    "domain": "Teaching",
+    "area": "Accessibility",
+    "title": "Flexible ways to participate in class",
+    "definition": "Different forms of participation are equally legitimate without requiring disclosure, adapted to class/room constraints.",
+    "impact": "Accessibility is about usability, not just technical availability. A resource, room or activity can exist while still costing some students far more energy to perceive, navigate, understand or act on. Repeated friction sends a message about who the default user is.",
+    "signs": [
+      "Key information or activities may be hard to perceive, navigate or complete in the available format or environment.",
+      "Students may need to ask repeatedly for versions or arrangements that could have been built in.",
+      "The effort needed just to access the learning can compete with the effort needed to learn."
+    ],
+    "actions": [
+      "Offer more than one way to contribute, such as speaking, posting or sharing through smaller groups.",
+      "Make participation expectations explicit without forcing one style of presence.",
+      "Avoid treating quiet participation as no participation."
+    ],
+    "practice": "Participation menu maker",
+    "relationship": "Participation agreement trial",
+    "evaluation": "More students have meaningful ways to contribute.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "accessibility-teaching-participation.html"
+  },
+  {
+    "id": "T22",
+    "domain": "Teaching",
+    "area": "Language",
+    "title": "Making academic language and norms visible",
+    "definition": "Unfamiliarity with norms and terminology is treated as normal, not a deficit.",
+    "impact": "University contains many hidden rules: what “critical analysis” means, what a rubric is really asking for, when it is acceptable to ask for help, or what counts as “professional” behaviour. If those rules remain unspoken, familiarity can be mistaken for capability.",
+    "signs": [
+      "Important expectations may remain implicit or be expressed only through insider terminology.",
+      "Students may be expected to infer processes or disciplinary conventions through trial and error.",
+      "Assessment can feel like a test of hidden rules rather than a supported opportunity to learn."
+    ],
+    "actions": [
+      "Invite students to ask about unfamiliar terms without embarrassment.",
+      "Explain new terminology in context and return to it often.",
+      "Avoid acting as though not knowing a convention means the student is not suited to the discipline."
+    ],
+    "practice": "Plain-language annotation kit",
+    "relationship": "Student question wall",
+    "evaluation": "Fewer unexplained terms and assumptions during teaching.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "language-teaching-unfamiliarity.html"
+  },
+  {
+    "id": "T23",
+    "domain": "Teaching",
+    "area": "Language",
+    "title": "Teaching disciplinary conventions",
+    "definition": "Hidden disciplinary conventions are surfaced and unpacked using examples.",
+    "impact": "University contains many hidden rules: what “critical analysis” means, what a rubric is really asking for, when it is acceptable to ask for help, or what counts as “professional” behaviour. If those rules remain unspoken, familiarity can be mistaken for capability.",
+    "signs": [
+      "Important expectations may remain implicit or be expressed only through insider terminology.",
+      "Students may be expected to infer processes or disciplinary conventions through trial and error.",
+      "Assessment can feel like a test of hidden rules rather than a supported opportunity to learn."
+    ],
+    "actions": [
+      "Show what the convention looks like and why it exists.",
+      "Use annotated examples to reveal the thinking behind a finished product.",
+      "Compare weak and strong versions to make tacit judgement visible."
+    ],
+    "practice": "Convention comparison cards",
+    "relationship": "Convention inquiry session",
+    "evaluation": "Students can explain and apply meaningful conventions.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "language-teaching-conventions.html"
+  },
+  {
+    "id": "T24",
+    "domain": "Teaching",
+    "area": "Language",
+    "title": "Supporting multilingual students",
+    "definition": "Students working in an additional language are accommodated in pace and materials.",
+    "impact": "University contains many hidden rules: what “critical analysis” means, what a rubric is really asking for, when it is acceptable to ask for help, or what counts as “professional” behaviour. If those rules remain unspoken, familiarity can be mistaken for capability.",
+    "signs": [
+      "Important expectations may remain implicit or be expressed only through insider terminology.",
+      "Students may be expected to infer processes or disciplinary conventions through trial and error.",
+      "Assessment can feel like a test of hidden rules rather than a supported opportunity to learn."
+    ],
+    "actions": [
+      "Provide extra processing time where possible.",
+      "Release language-heavy materials early.",
+      "Use clear structure and signposting to reduce avoidable language load."
+    ],
+    "practice": "Multilingual participation toolkit",
+    "relationship": "Multilingual support co-design",
+    "evaluation": "Language supports improve access to disciplinary learning without lowering expectations.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "language-teaching-language-accommodations.html"
+  },
+  {
+    "id": "T25",
+    "domain": "Teaching",
+    "area": "Language",
+    "title": "Teaching digital literacies",
+    "definition": "Digital literacies are taught, drawing on Library resources where relevant.",
+    "impact": "University contains many hidden rules: what “critical analysis” means, what a rubric is really asking for, when it is acceptable to ask for help, or what counts as “professional” behaviour. If those rules remain unspoken, familiarity can be mistaken for capability.",
+    "signs": [
+      "Important expectations may remain implicit or be expressed only through insider terminology.",
+      "Students may be expected to infer processes or disciplinary conventions through trial and error.",
+      "Assessment can feel like a test of hidden rules rather than a supported opportunity to learn."
+    ],
+    "actions": [
+      "Identify which digital practices students are expected to use, from databases to citation tools.",
+      "Teach or link to these explicitly rather than assuming prior experience.",
+      "Integrate library or support resources into the course workflow."
+    ],
+    "practice": "Digital onboarding walkthrough builder",
+    "relationship": "Digital task usability clinic",
+    "evaluation": "Students can complete the required workflow with fewer avoidable barriers.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "language-teaching-digital-literacies.html"
+  },
+  {
+    "id": "T26",
+    "domain": "Assessment",
+    "area": "Respect",
+    "title": "Cultural assumptions and bias in assessment",
+    "definition": "Cultural assumptions and hidden norms about expression are identified and removed where irrelevant to outcomes.",
+    "impact": "Teaching is never neutral. Choices about readings, cases, examples, guest speakers, classroom norms and professional pathways tell students whose lives and knowledge are considered normal, legitimate or peripheral. When students cannot recognise themselves or their communities in the discipline, participation can start to feel risky or pointless.",
+    "signs": [
+      "The course may centre only a narrow set of identities, voices or professional pathways.",
+      "Students may encounter norms that quietly position some ways of being as more legitimate than others.",
+      "Participation can become more cautious when students expect to be stereotyped, ignored or made responsible for representing a whole group."
+    ],
+    "actions": [
+      "Check whether the task rewards one style of expression when that style is not the learning outcome.",
+      "Clarify which conventions are essential and which are inherited habits.",
+      "Rewrite criteria so they assess the capability you genuinely care about."
+    ],
+    "practice": "Bias-aware rubric rewrite lab",
+    "relationship": "Criteria interpretation workshop",
+    "evaluation": "Clearer, less culturally arbitrary criteria while maintaining standards.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "respect-assessment-norms.html"
+  },
+  {
+    "id": "T27",
+    "domain": "Assessment",
+    "area": "Respect",
+    "title": "Multiple ways to demonstrate learning",
+    "definition": "Diverse ways of knowing and demonstrating learning are enabled, not restricted to one mode.",
+    "impact": "Teaching is never neutral. Choices about readings, cases, examples, guest speakers, classroom norms and professional pathways tell students whose lives and knowledge are considered normal, legitimate or peripheral. When students cannot recognise themselves or their communities in the discipline, participation can start to feel risky or pointless.",
+    "signs": [
+      "The course may centre only a narrow set of identities, voices or professional pathways.",
+      "Students may encounter norms that quietly position some ways of being as more legitimate than others.",
+      "Participation can become more cautious when students expect to be stereotyped, ignored or made responsible for representing a whole group."
+    ],
+    "actions": [
+      "Offer equivalent formats where the mode itself is not essential.",
+      "Use common criteria across modes so standards remain visible.",
+      "Explain why flexibility is being offered and what remains constant."
+    ],
+    "practice": "Equivalence checker",
+    "relationship": "Format prototyping lab",
+    "evaluation": "Viable demonstration routes assess the same intended learning.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "respect-assessment-multiple-ways.html"
+  },
+  {
+    "id": "T28",
+    "domain": "Assessment",
+    "area": "Respect",
+    "title": "Respectful and constructive feedback",
+    "definition": "Feedback is given with courtesy and intellectual seriousness.",
+    "impact": "Teaching is never neutral. Choices about readings, cases, examples, guest speakers, classroom norms and professional pathways tell students whose lives and knowledge are considered normal, legitimate or peripheral. When students cannot recognise themselves or their communities in the discipline, participation can start to feel risky or pointless.",
+    "signs": [
+      "The course may centre only a narrow set of identities, voices or professional pathways.",
+      "Students may encounter norms that quietly position some ways of being as more legitimate than others.",
+      "Participation can become more cautious when students expect to be stereotyped, ignored or made responsible for representing a whole group."
+    ],
+    "actions": [
+      "Write feedback as if speaking to a capable learner, not sorting them into worthiness categories.",
+      "Name what is working as well as the next step.",
+      "Avoid unnecessary shaming language or tone."
+    ],
+    "practice": "Feedback rewrite cards",
+    "relationship": "Feedback norms workshop",
+    "evaluation": "Feedback is actionable and respectful from students’ perspectives.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "respect-assessment-feedback.html"
+  },
+  {
+    "id": "T29",
+    "domain": "Assessment",
+    "area": "Equity",
+    "title": "Inclusive assessment adjustments",
+    "definition": "Flexible arrangements are built in, without requiring disclosure.",
+    "impact": "The same course requirement can land very differently depending on time, money, care, disability, work, housing or confidence. Equity asks whether students with different lives have a real opportunity to participate and succeed, rather than simply receiving the same rule.",
+    "signs": [
+      "Requirements may assume spare time, predictable schedules, money, transport or uninterrupted study conditions.",
+      "Support or flexibility may exist only after a student discloses private circumstances.",
+      "One difficult week can become a major barrier when recovery is not built in."
+    ],
+    "actions": [
+      "Design short extensions, alternative participation routes or recovery options as normal features where appropriate.",
+      "Keep disclosure requirements proportionate to the decision being made.",
+      "Explain the pathway before students need it."
+    ],
+    "practice": "Assessment adjustment redesign worksheet",
+    "relationship": "Assessment barrier review",
+    "evaluation": "Fewer preventable assessment barriers and clear adjustment pathways.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "equity-assessment-flexible-arrangements.html"
+  },
+  {
+    "id": "T30",
+    "domain": "Assessment",
+    "area": "Equity",
+    "title": "Inclusive group work and assessment",
+    "definition": "Group work is structured (role rotation, agreements) to prevent reproducing inequities.",
+    "impact": "The same course requirement can land very differently depending on time, money, care, disability, work, housing or confidence. Equity asks whether students with different lives have a real opportunity to participate and succeed, rather than simply receiving the same rule.",
+    "signs": [
+      "Requirements may assume spare time, predictable schedules, money, transport or uninterrupted study conditions.",
+      "Support or flexibility may exist only after a student discloses private circumstances.",
+      "One difficult week can become a major barrier when recovery is not built in."
+    ],
+    "actions": [
+      "Set clear roles and expectations rather than leaving everything to social negotiation.",
+      "Build in checkpoints and escalation routes.",
+      "Consider how availability, confidence and prior experience may shape who does what."
+    ],
+    "practice": "Group fairness toolkit",
+    "relationship": "Group agreement and repair session",
+    "evaluation": "Group expectations are transparent and intervention is accessible.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "equity-assessment-groupwork.html"
+  },
+  {
+    "id": "T31",
+    "domain": "Assessment",
+    "area": "Equity",
+    "title": "Low-stakes practice and feedback",
+    "definition": "Drafts and formative checkpoints are embedded, not reserved for special consideration.",
+    "impact": "The same course requirement can land very differently depending on time, money, care, disability, work, housing or confidence. Equity asks whether students with different lives have a real opportunity to participate and succeed, rather than simply receiving the same rule.",
+    "signs": [
+      "Requirements may assume spare time, predictable schedules, money, transport or uninterrupted study conditions.",
+      "Support or flexibility may exist only after a student discloses private circumstances.",
+      "One difficult week can become a major barrier when recovery is not built in."
+    ],
+    "actions": [
+      "Add low-stakes checkpoints that make progress visible before the final due date.",
+      "Use them to surface confusion while there is still time to recover.",
+      "Keep the checkpoint useful even for students who are behind."
+    ],
+    "practice": "Low-stakes rehearsal builder",
+    "relationship": "Rehearsal review",
+    "evaluation": "Students can practise the intended capability and act on feedback before grading.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "equity-assessment-checkpoints.html"
+  },
+  {
+    "id": "T32",
+    "domain": "Assessment",
+    "area": "Equity",
+    "title": "Transparent marking and grade review",
+    "definition": "Marking and grade-query processes are communicated proactively, not left for students to discover.",
+    "impact": "The same course requirement can land very differently depending on time, money, care, disability, work, housing or confidence. Equity asks whether students with different lives have a real opportunity to participate and succeed, rather than simply receiving the same rule.",
+    "signs": [
+      "Requirements may assume spare time, predictable schedules, money, transport or uninterrupted study conditions.",
+      "Support or flexibility may exist only after a student discloses private circumstances.",
+      "One difficult week can become a major barrier when recovery is not built in."
+    ],
+    "actions": [
+      "Explain how marking works, what moderation means and how students can query results.",
+      "Make the process easy to find at the time of return.",
+      "Reduce mystery around grading so students do not need insider knowledge to seek clarification."
+    ],
+    "practice": "Marking transparency pack",
+    "relationship": "Grade pathway walkthrough",
+    "evaluation": "Students can understand marking decisions and locate a fair review route.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "equity-assessment-grade-processes.html"
+  },
+  {
+    "id": "T33",
+    "domain": "Assessment",
+    "area": "Accessibility",
+    "title": "Choice and flexibility in assessment",
+    "definition": "Genuine choice of topic is available where not itself the outcome; format variety spans items, not one task.",
+    "impact": "Accessibility is about usability, not just technical availability. A resource, room or activity can exist while still costing some students far more energy to perceive, navigate, understand or act on. Repeated friction sends a message about who the default user is.",
+    "signs": [
+      "Key information or activities may be hard to perceive, navigate or complete in the available format or environment.",
+      "Students may need to ask repeatedly for versions or arrangements that could have been built in.",
+      "The effort needed just to access the learning can compete with the effort needed to learn."
+    ],
+    "actions": [
+      "Offer choice where it supports engagement and does not compromise outcomes.",
+      "Distribute format variety across the course rather than making one “special” flexible task.",
+      "Keep guidance clear so choice reduces barriers rather than creating confusion."
+    ],
+    "practice": "Choice feasibility matrix",
+    "relationship": "Option usability panel",
+    "evaluation": "Assessment choices are usable rather than merely nominal.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "accessibility-assessment-choice.html"
+  },
+  {
+    "id": "T34",
+    "domain": "Assessment",
+    "area": "Accessibility",
+    "title": "Accessible assessment materials and criteria",
+    "definition": "Materials and marking criteria are accessible by design, with criterion explained in eLearning tool pilots.",
+    "impact": "Accessibility is about usability, not just technical availability. A resource, room or activity can exist while still costing some students far more energy to perceive, navigate, understand or act on. Repeated friction sends a message about who the default user is.",
+    "signs": [
+      "Key information or activities may be hard to perceive, navigate or complete in the available format or environment.",
+      "Students may need to ask repeatedly for versions or arrangements that could have been built in.",
+      "The effort needed just to access the learning can compete with the effort needed to learn."
+    ],
+    "actions": [
+      "Check rubrics, exemplars and task sheets for clarity and accessibility.",
+      "Explain the criteria in class or through an accessible walkthrough.",
+      "Pilot or test tools before use, especially if they introduce navigation barriers."
+    ],
+    "practice": "Assessment accessibility repair checklist",
+    "relationship": "Assessment access test",
+    "evaluation": "Students can independently locate, read and use assessment materials.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "accessibility-assessment-criteria.html"
+  },
+  {
+    "id": "T35",
+    "domain": "Assessment",
+    "area": "Accessibility",
+    "title": "Accessible feedback formats",
+    "definition": "Multiple means of accessing feedback let students act on it in a mode that works.",
+    "impact": "Accessibility is about usability, not just technical availability. A resource, room or activity can exist while still costing some students far more energy to perceive, navigate, understand or act on. Repeated friction sends a message about who the default user is.",
+    "signs": [
+      "Key information or activities may be hard to perceive, navigate or complete in the available format or environment.",
+      "Students may need to ask repeatedly for versions or arrangements that could have been built in.",
+      "The effort needed just to access the learning can compete with the effort needed to learn."
+    ],
+    "actions": [
+      "Offer feedback in more than one mode where feasible, such as written comments plus an audio summary.",
+      "Make feedback easy to find and return to.",
+      "Ensure the mode supports the student to understand the next step."
+    ],
+    "practice": "Feedback format converter",
+    "relationship": "Feedback access trial",
+    "evaluation": "Students can access equivalent feedback information in workable formats.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "accessibility-assessment-feedback-modes.html"
+  },
+  {
+    "id": "T36",
+    "domain": "Assessment",
+    "area": "Language",
+    "title": "Clear assessment instructions and criteria",
+    "definition": "Clear language is used in instructions, criteria, and feedback, with key terms explained.",
+    "impact": "University contains many hidden rules: what “critical analysis” means, what a rubric is really asking for, when it is acceptable to ask for help, or what counts as “professional” behaviour. If those rules remain unspoken, familiarity can be mistaken for capability.",
+    "signs": [
+      "Important expectations may remain implicit or be expressed only through insider terminology.",
+      "Students may be expected to infer processes or disciplinary conventions through trial and error.",
+      "Assessment can feel like a test of hidden rules rather than a supported opportunity to learn."
+    ],
+    "actions": [
+      "Write instructions in plain, direct language without losing disciplinary precision.",
+      "Explain key assessment terms and link them to criteria.",
+      "Check that feedback points to a next move rather than restating the criterion label."
+    ],
+    "practice": "Transparent brief builder",
+    "relationship": "Assessment interpretation clinic",
+    "evaluation": "Students can explain what they need to do and how success is judged.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "language-assessment-clear-language.html"
+  },
+  {
+    "id": "T37",
+    "domain": "Assessment",
+    "area": "Language",
+    "title": "Preparing students for high-stakes assessment",
+    "definition": "Low-stakes activities scaffold disciplinary communication.",
+    "impact": "University contains many hidden rules: what “critical analysis” means, what a rubric is really asking for, when it is acceptable to ask for help, or what counts as “professional” behaviour. If those rules remain unspoken, familiarity can be mistaken for capability.",
+    "signs": [
+      "Important expectations may remain implicit or be expressed only through insider terminology.",
+      "Students may be expected to infer processes or disciplinary conventions through trial and error.",
+      "Assessment can feel like a test of hidden rules rather than a supported opportunity to learn."
+    ],
+    "actions": [
+      "Let students practise unfamiliar genres before they are graded heavily.",
+      "Use short, low-stakes opportunities to build vocabulary and confidence.",
+      "Treat these activities as part of the learning pathway, not add-ons."
+    ],
+    "practice": "Assessment rehearsal planner",
+    "relationship": "Conditions review workshop",
+    "evaluation": "Students understand conditions and can prepare for the actual capability assessed.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "language-assessment-low-stakes.html"
+  },
+  {
+    "id": "T38",
+    "domain": "Assessment",
+    "area": "Language",
+    "title": "Using annotated assessment exemplars",
+    "definition": "Annotated exemplars, supported by activities that unpack them, model assessment expectations.",
+    "impact": "University contains many hidden rules: what “critical analysis” means, what a rubric is really asking for, when it is acceptable to ask for help, or what counts as “professional” behaviour. If those rules remain unspoken, familiarity can be mistaken for capability.",
+    "signs": [
+      "Important expectations may remain implicit or be expressed only through insider terminology.",
+      "Students may be expected to infer processes or disciplinary conventions through trial and error.",
+      "Assessment can feel like a test of hidden rules rather than a supported opportunity to learn."
+    ],
+    "actions": [
+      "Provide more than a finished sample by annotating what makes it effective.",
+      "Ask students to analyse exemplars against criteria.",
+      "Use the activity to surface common misunderstandings before submission."
+    ],
+    "practice": "Exemplar annotation kit",
+    "relationship": "Shared quality judgement session",
+    "evaluation": "Students understand quality criteria and can apply them to their own work.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "language-assessment-annotated-exemplars.html"
+  },
+  {
+    "id": "T39",
+    "domain": "Assessment",
+    "area": "Language",
+    "title": "Feedback for academic communication",
+    "definition": "Feedback addresses communication development, not just correctness.",
+    "impact": "University contains many hidden rules: what “critical analysis” means, what a rubric is really asking for, when it is acceptable to ask for help, or what counts as “professional” behaviour. If those rules remain unspoken, familiarity can be mistaken for capability.",
+    "signs": [
+      "Important expectations may remain implicit or be expressed only through insider terminology.",
+      "Students may be expected to infer processes or disciplinary conventions through trial and error.",
+      "Assessment can feel like a test of hidden rules rather than a supported opportunity to learn."
+    ],
+    "actions": [
+      "Comment on how effectively meaning is being made, not only surface errors.",
+      "Prioritise the next most useful improvement rather than listing every issue.",
+      "Where possible, create a later opportunity to apply the feedback."
+    ],
+    "practice": "Communication revision planner",
+    "relationship": "Revision dialogue",
+    "evaluation": "Students can act on communication feedback while retaining agency.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "language-assessment-feedback-development.html"
+  },
+  {
+    "id": "H01",
+    "domain": "Curriculum",
+    "area": "How-to",
+    "title": "Run an inclusive course check",
+    "definition": "Use a short scan to find the most obvious inclusion barriers before you begin a deeper review.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "A short review identifies obvious barriers across access, representation, flexibility and expectations before a deeper redesign."
+    ],
+    "actions": [
+      "Check who and what is represented across the course.",
+      "Check whether time, cost and scheduling assume an “ideal” student.",
+      "Check whether materials and environments are accessible by default.",
+      "Check what students are expected to know that the course never explicitly teaches."
+    ],
+    "practice": "Interactive course triage",
+    "relationship": "Course improvement huddle",
+    "evaluation": "One jointly selected course improvement is implemented and reviewed.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-curriculum-quick-check.html"
+  },
+  {
+    "id": "H02",
+    "domain": "Curriculum",
+    "area": "How-to",
+    "title": "Check your learning outcomes",
+    "definition": "Make sure outcomes describe the capabilities students actually need and do not hide unnecessary cultural or disciplinary assumptions.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Learning outcomes describe the capabilities students need without adding unnecessary assumptions about how those capabilities must be expressed."
+    ],
+    "actions": [
+      "Underline the capability each outcome is really asking students to develop.",
+      "Check whether any wording assumes unexplained professional or disciplinary norms.",
+      "Ask whether inclusive or intercultural capability is genuinely part of good practice in the discipline.",
+      "Check that assessment can measure the outcome without requiring irrelevant modes or conventions."
+    ],
+    "practice": "Learning outcome checker",
+    "relationship": "Outcome language test",
+    "evaluation": "Revised outcomes convey the intended capability more consistently.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-curriculum-learning-outcomes.html"
+  },
+  {
+    "id": "H03",
+    "domain": "Curriculum",
+    "area": "How-to",
+    "title": "Check representation across your course",
+    "definition": "Look beyond a single “diversity week” and check who is visible as an ordinary knowledge-maker, practitioner and possible future.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Knowledge, examples, cases and professional futures reflect a wider range of people and perspectives across the whole course."
+    ],
+    "actions": [
+      "Scan readings, cases, examples and speakers across the whole semester.",
+      "Notice which groups appear only as problems, patients, clients or disadvantaged populations.",
+      "Add credible disciplinary and community voices where perspectives are narrow.",
+      "Check that representation is connected to core disciplinary questions rather than token content."
+    ],
+    "practice": "Course representation heatmap",
+    "relationship": "Representation action meeting",
+    "evaluation": "Specific gaps are addressed without tokenistic additions.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-curriculum-representation.html"
+  },
+  {
+    "id": "H04",
+    "domain": "Curriculum",
+    "area": "How-to",
+    "title": "Check workload, timing and hidden costs",
+    "definition": "Find course features that make participation harder because of time, money, travel or competing responsibilities rather than academic capability.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "The real time, cost and participation demands of the course are visible, and avoidable barriers are reduced."
+    ],
+    "actions": [
+      "Map the real weekly workload, including peaks and compulsory activities.",
+      "List costs beyond tuition: software, transport, materials, uniforms or unpaid time.",
+      "Check whether part-time or interrupted study remains coherent.",
+      "Move information about unavoidable commitments and costs as early as possible."
+    ],
+    "practice": "Semester pressure dashboard",
+    "relationship": "Semester pressure redesign",
+    "evaluation": "Reduced avoidable peak demand or cost, with changes communicated.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-curriculum-load-costs.html"
+  },
+  {
+    "id": "H05",
+    "domain": "Curriculum",
+    "area": "How-to",
+    "title": "Build common adjustments into course design",
+    "definition": "Turn frequently requested individual adjustments into ordinary course features where the learning outcomes allow.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Recurring supports are built into the course from the start so students do not need to repeatedly disclose or negotiate for them."
+    ],
+    "actions": [
+      "Look at the adjustments students request most often.",
+      "Separate supports that can be available to everyone from genuinely individual needs.",
+      "Build common access routes into the default course design.",
+      "Make the remaining individual support pathway easy to find and use."
+    ],
+    "practice": "Course adjustment pathway builder",
+    "relationship": "Recurring-barrier design meeting",
+    "evaluation": "One recurring barrier is addressed without restricting individual support.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-curriculum-common-adjustments.html"
+  },
+  {
+    "id": "H06",
+    "domain": "Curriculum",
+    "area": "How-to",
+    "title": "Make the hidden curriculum visible",
+    "definition": "Identify the academic, disciplinary and digital rules students currently have to infer through trial and error.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Disciplinary conventions, processes and expectations that experienced students may take for granted are explained and taught."
+    ],
+    "actions": [
+      "List the literacies students need to succeed in the course.",
+      "Identify which are explicitly taught and which are only assumed.",
+      "Add examples, glossaries, worked processes or short explanations at the point of need.",
+      "Sequence literacy development across the program rather than repeating or outsourcing it."
+    ],
+    "practice": "Hidden-rule scavenger hunt",
+    "relationship": "Student-led orientation redesign",
+    "evaluation": "Newcomers can navigate a key process without informal insider knowledge.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-curriculum-hidden-curriculum.html"
+  },
+  {
+    "id": "H07",
+    "domain": "Teaching",
+    "area": "How-to",
+    "title": "Plan an inclusive learning session",
+    "definition": "Use a quick planning routine to make live teaching clearer, safer and easier to participate in.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "The session has clear goals, a predictable structure, accessible materials and more than one way to engage."
+    ],
+    "actions": [
+      "State what students should be able to do by the end of the session.",
+      "Plan more than one way for students to engage with key ideas.",
+      "Build thinking and processing time into the session.",
+      "Make participation expectations clear and avoid unnecessary public risk."
+    ],
+    "practice": "Inclusive lesson plan builder",
+    "relationship": "Lesson co-planning activity",
+    "evaluation": "A changed lesson supports access and participation, checked after delivery.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-teaching-plan-session.html"
+  },
+  {
+    "id": "H08",
+    "domain": "Teaching",
+    "area": "How-to",
+    "title": "Increase participation without putting students on the spot",
+    "definition": "Create lower-risk ways to contribute so participation does not depend on speed, confidence or comfort speaking publicly.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Students have more than one legitimate way to contribute and are not required to perform confidence or disclose personal information to participate."
+    ],
+    "actions": [
+      "Explain how participation will work before asking for it.",
+      "Use think time before inviting responses.",
+      "Offer different contribution routes where the activity allows.",
+      "Avoid treating quietness or slower response as lack of understanding."
+    ],
+    "practice": "Low-pressure activity picker",
+    "relationship": "Participation micro-experiment",
+    "evaluation": "More students can choose a meaningful contribution route.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-teaching-participation.html"
+  },
+  {
+    "id": "H09",
+    "domain": "Teaching",
+    "area": "How-to",
+    "title": "Make live teaching easier to follow",
+    "definition": "Reduce avoidable cognitive and sensory load while keeping the disciplinary complexity that matters.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Students can follow the structure of a class, process key information in more than one way and revisit important content where needed."
+    ],
+    "actions": [
+      "Chunk complex explanations and clearly signpost transitions.",
+      "Describe essential visuals and provide accessible source materials.",
+      "Pause after dense ideas so students can process before moving on.",
+      "Release key materials early enough for students who need preparation time."
+    ],
+    "practice": "Live-teaching followability checklist",
+    "relationship": "Followability observation",
+    "evaluation": "Students can follow the sequence and identify key concepts.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-teaching-followable.html"
+  },
+  {
+    "id": "H10",
+    "domain": "Teaching",
+    "area": "How-to",
+    "title": "Explain disciplinary language and hidden norms",
+    "definition": "Help students learn how the discipline thinks and communicates instead of expecting them to infer it.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Key disciplinary terms, participation norms and tacit rules are explained rather than assumed."
+    ],
+    "actions": [
+      "Name unfamiliar terms when they first appear.",
+      "Model how an expert approaches an unfamiliar problem.",
+      "Explain the purpose behind conventions, not only the rule.",
+      "Teach the digital tools and information practices students are expected to use."
+    ],
+    "practice": "Explain-a-convention builder",
+    "relationship": "Norms unpacking session",
+    "evaluation": "Students can explain why a convention matters and how to use it.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-teaching-hidden-norms.html"
+  },
+  {
+    "id": "H11",
+    "domain": "Teaching",
+    "area": "How-to",
+    "title": "Respond to microaggressions and difficult moments",
+    "definition": "Prepare simple ways to protect participation when a comment or interaction makes the learning environment less safe.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "There are clear expectations for respectful participation, and harmful comments or microaggressions are addressed rather than left for affected students to manage."
+    ],
+    "actions": [
+      "Do not leave a harmful comment completely unaddressed.",
+      "Name the issue without turning the class into a trial of the person who spoke.",
+      "Reconnect the response to the class norms and learning purpose.",
+      "Follow up privately where extra support or repair is needed."
+    ],
+    "practice": "Response decision rehearsal",
+    "relationship": "Facilitated repair planning",
+    "evaluation": "Teaching teams have an agreed response and follow-up plan.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-teaching-difficult-moments.html"
+  },
+  {
+    "id": "H12",
+    "domain": "Teaching",
+    "area": "How-to",
+    "title": "Re-engage students early",
+    "definition": "Use supportive outreach and clear re-entry points before disengagement becomes failure.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Changes in attendance or participation are noticed early and followed up supportively before students become disconnected."
+    ],
+    "actions": [
+      "Notice patterns of absence or non-engagement early.",
+      "Reach out with a short, non-judgemental message.",
+      "Tell the student exactly what they need to do next to re-enter.",
+      "Repeat help pathways at pressure points rather than only in week 1."
+    ],
+    "practice": "Re-engagement pathway planner",
+    "relationship": "Re-entry walkthrough",
+    "evaluation": "Students can identify and use a realistic route back into learning.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-teaching-reengage.html"
+  },
+  {
+    "id": "H13",
+    "domain": "Assessment",
+    "area": "How-to",
+    "title": "Check assessment and learning outcome alignment",
+    "definition": "Keep the challenge that belongs to the discipline and remove task demands that are not part of the intended capability.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Each task has a clear purpose, and its format and criteria point directly back to the learning outcomes it is meant to assess."
+    ],
+    "actions": [
+      "Write down the exact learning outcome being assessed.",
+      "List everything the task requires students to do to demonstrate it.",
+      "Circle requirements that are genuinely part of the outcome; question the rest.",
+      "Check that the rubric rewards the intended capability rather than polish, speed, confidence or familiarity."
+    ],
+    "practice": "Alignment matrix tool",
+    "relationship": "Alignment review studio",
+    "evaluation": "Assessment requirements demonstrably support intended outcomes.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-assessment-alignment.html"
+  },
+  {
+    "id": "H14",
+    "domain": "Assessment",
+    "area": "How-to",
+    "title": "Create a clear and useful rubric",
+    "definition": "Build criteria students can understand before submission and staff can use consistently when judging the intended learning.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Criteria describe observable qualities of the intended learning instead of relying on vague labels such as “professional” or “excellent”."
+    ],
+    "actions": [
+      "Start from the learning outcomes, not from inherited rubric categories.",
+      "Use concrete language to describe what quality looks like.",
+      "Remove vague labels such as “professional” unless you define the observable capability.",
+      "Use exemplars or a short walkthrough to show how criteria apply in practice."
+    ],
+    "practice": "Rubric design worksheet",
+    "relationship": "Rubric calibration workshop",
+    "evaluation": "Criteria are clearer and marking interpretations more consistent.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-assessment-rubric.html"
+  },
+  {
+    "id": "H15",
+    "domain": "Assessment",
+    "area": "How-to",
+    "title": "Build common adjustments into assessment",
+    "definition": "Anticipate common disruptions and access needs so students do not have to repeatedly prove that their circumstances are legitimate.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Common needs are anticipated in the task design instead of being handled only after individual students ask."
+    ],
+    "actions": [
+      "Identify the extensions, alternatives or access adjustments students request most often.",
+      "Check which can be built into the task without changing the learning outcome.",
+      "Publish flexibility and recovery options before students need them.",
+      "Keep individual adjustment pathways for needs that cannot be met universally."
+    ],
+    "practice": "Assessment adjustment planning tool",
+    "relationship": "Assessment access planning session",
+    "evaluation": "An avoidable assessment barrier is removed; formal rights remain intact.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-assessment-common-adjustments.html"
+  },
+  {
+    "id": "H16",
+    "domain": "Assessment",
+    "area": "How-to",
+    "title": "Make assessment instructions clear",
+    "definition": "Reduce guesswork without reducing disciplinary complexity.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Students can quickly see what they need to do, what matters most and how their work will be judged."
+    ],
+    "actions": [
+      "State the purpose of the task and what students are meant to demonstrate.",
+      "Break the task into clear steps and define key terms.",
+      "Check that instructions, rubric and exemplars tell the same story.",
+      "Show at least one worked or annotated example where the genre is unfamiliar."
+    ],
+    "practice": "Assessment brief clarity check",
+    "relationship": "Brief comprehension test",
+    "evaluation": "Students understand the task and submission expectations.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-assessment-instructions.html"
+  },
+  {
+    "id": "H17",
+    "domain": "Assessment",
+    "area": "How-to",
+    "title": "Design more equitable group work",
+    "definition": "Structure collaboration so availability, confidence and social familiarity do not decide who succeeds.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Roles, expectations, communication and accountability are structured so participation does not depend on confidence, availability or informal social power."
+    ],
+    "actions": [
+      "Make roles, scope and communication expectations explicit.",
+      "Use bounded collaboration windows rather than expecting constant availability.",
+      "Build in a midpoint check and a private escalation route.",
+      "Assess the intended collaborative capability rather than popularity or social polish."
+    ],
+    "practice": "Group assessment design planner",
+    "relationship": "Group work design clinic",
+    "evaluation": "Group work has usable safeguards against exclusion and unfair contribution burdens.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-assessment-groupwork.html"
+  },
+  {
+    "id": "H18",
+    "domain": "Assessment",
+    "area": "How-to",
+    "title": "Make feedback useful and accessible",
+    "definition": "Give students feedback they can understand, access and use in their next piece of work.",
+    "impact": "Student impact explanation to develop. Use student experience to identify the barriers this task is intended to address.",
+    "signs": [
+      "Students can understand the feedback, access it in a usable form and see what to do next."
+    ],
+    "actions": [
+      "Identify the most important next move rather than listing every weakness.",
+      "Use respectful language that treats the student as a developing learner.",
+      "Offer accessible feedback modes where feasible.",
+      "Create a later opportunity to apply the feedback."
+    ],
+    "practice": "Feedback usefulness and access checker",
+    "relationship": "Feedback improvement cycle",
+    "evaluation": "Students can access feedback and use it to improve subsequent work.",
+    "knowledge": "Further reading and knowledge resources",
+    "filename": "howto-assessment-feedback.html"
+  }
+]

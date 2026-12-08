@@ -6398,3 +6398,26 @@ html[data-design="3"] body.page-framework-element .hub-content > .option2-framew
   .option3-framework-minimal h2 {font-size: 22px; margin-top: 26px;}
   .option3-framework-minimal .option3-minimal-copy {padding: 14px 16px;}
 }
+
+/* 2026-12-08 Content plan layouts — framework topics and quick how-to pages */
+body.page-content-plan .hub-content > .plan-option {display:none !important;}
+body.page-content-plan .hub-content > .plan-option-1 {display:block !important;}
+html[data-design="2"] body.page-content-plan .hub-content > .plan-option-1, html[data-design="3"] body.page-content-plan .hub-content > .plan-option-1 {display:none !important;}
+html[data-design="2"] body.page-content-plan .hub-content > .plan-option-2, html[data-design="3"] body.page-content-plan .hub-content > .plan-option-3 {display:block !important;}
+.page-content-plan .plan-content {max-width:900px; padding-top:0; margin:0 0 48px;}
+.page-content-plan .plan-notice {font-size:14px; line-height:1.55; border-left:3px solid #51247a; background:#f5f4f7; padding:12px 16px; margin:24px 0 32px; color:#333;}
+.page-content-plan .plan-section {margin:0 0 34px; padding:0;}
+.page-content-plan .plan-section h2 {font-size:28px; font-weight:500; line-height:1.25; margin:0 0 14px; color:#242424;}
+.page-content-plan .plan-section p,.page-content-plan .plan-section li {font-size:16px;line-height:1.6;}
+.page-content-plan .plan-section ul {margin:0 0 18px;padding-left:24px;}
+.page-content-plan .plan-section li {margin:0 0 7px;}
+.page-content-plan .plan-asset {margin:18px 0 16px; padding:18px 22px; border:1px dashed #82758d; background:#faf9fb; border-radius:2px;}
+.page-content-plan .plan-asset__label {display:block; font-size:12px; letter-spacing:.035em; font-weight:500; color:#51247a; margin:0 0 7px;}
+.page-content-plan .plan-asset .plan-asset__title {font-size:19px;line-height:1.35;font-weight:500;margin:0 0 7px;color:#242424;}
+.page-content-plan .plan-asset p {font-size:14px;line-height:1.5;margin:0;color:#514a54;}
+.page-content-plan .plan-html-version {margin-top:32px;padding-top:24px;border-top:1px solid #d9d5dc;scroll-margin-top:20px;}
+.page-content-plan .plan-html-heading {font-size:22px;margin:0 0 24px;color:#51247a;}
+.page-content-plan .plan-option-3 .plan-section {margin-bottom:32px;}
+.page-content-plan .plan-option-3 .plan-section h2 {font-size:25px;}
+.page-content-plan .plan-small {font-weight:500;}
+@media(max-width:767px){.page-content-plan .plan-section h2,.page-content-plan .plan-option-3 .plan-section h2{font-size:23px;}.page-content-plan .plan-asset{padding:15px 16px;}}
